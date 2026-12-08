@@ -172,6 +172,10 @@ a {
     font-size: 38px;
 }
 
+.login .auth-error {
+    color: #ff7777;
+}
+
 .login .auth-form label {
     margin-top: 20px;
     margin-bottom: 8px;

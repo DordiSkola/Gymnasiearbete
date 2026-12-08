@@ -1,5 +1,25 @@
 <?php
+session_start();
+
 require_once '../assets/config/db.php';
+require_once '../assets/functions.php';
+
+$felmeddelande = "";
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+
+    $email = trim($_POST['email']);
+    $pwd = $_POST['password'];
+
+    if (loggaInKund($pdo, $email, $pwd)) {
+
+        header('Location:index.php');
+        exit();
+    } else {
+
+        $felmeddelande = "Felaktig e-post eller lösenord. Kontrollera dina uppgifter eller skapa ett konto.";
+    }
+}
 ?>
 
 <!DOCTYPE html>
@@ -39,6 +59,9 @@ require_once '../assets/config/db.php';
 
             <h2>LOGGA IN</h2>
             <p>Välkommen tillbaka till D&H Strength</p>
+            <?php if ($felmeddelande !== ""): ?>
+                <p class="auth-error" role="alert"><?= htmlspecialchars($felmeddelande, ENT_QUOTES, 'UTF-8') ?></p>
+            <?php endif; ?>
 
             <form action="" method="POST">
 
