@@ -84,7 +84,7 @@
         <div>
             <h1>VÅRA GYM</h1>
             <p>Olika gym. Samma mål - att göra dig starkare</p>
-            <button><a href="sidor/gyms.php">Läs mer →</a></button>
+            <a href="sidor/gyms.php"><button>Läs mer →</button></a>
         </div>
 
         <div class="enbild">
@@ -110,7 +110,7 @@
                 <div class="text">
                     <h1>MEDLEMSKAP</h1>
                     <p>Välj det medlemskap som passar dig</p>
-                    <button>Se alla medlemskap →</button>
+                    <a href="sidor/medlemskap.php"><button>Se alla medlemskap →</button></a>
                 </div>
 
                 <div class="medlemskap-boxar">
@@ -121,7 +121,7 @@
                             <li>Träna en dag</li>
                             <li>Ingen bindningstid</li>
                         </ul>
-                        <button>Köp dagskort</button>
+                        <a href="sidor/medlemskap.php"><button>Köp dagskort</button></a>
                     </article>
 
                     <article class="medlems-box">
@@ -131,7 +131,7 @@
                             <li>Obegränsad träning</li>
                             <li>Ingen bindningstid</li>
                         </ul>
-                        <button>Bli medlem</button>
+                        <a href="sidor/medlemskap.php"><button>Bli medlem</button></a>
                     </article>
 
                     <article class="medlems-box">
@@ -141,7 +141,7 @@
                             <li>Spara 1188kr</li>
                             <li>Obegränsad träning</li>
                         </ul>
-                        <button>Bli medlem</button>
+                        <a href="sidor/medlemskap.php"><button>Bli medlem</button></a>
                     </article>
                 </div>
             </div>

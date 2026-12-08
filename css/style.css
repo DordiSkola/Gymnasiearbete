@@ -221,7 +221,7 @@ a {
     height: 20cqmax;
     width: 100%;
     gap: 15px;
-    background-color: rgba(0, 0, 0, 0.4);
+    background-color: rgba(0, 0, 0, 0.5);
     text-align: start;
     align-items: center;
     justify-content: space-around;
@@ -423,6 +423,10 @@ footer {
     height: 2cqmax;
     color: white;
     font-size: larger;
+}
+
+.index .länkar a {
+    background-color: transparent;
 }
 
 .index .länkar button:hover {
